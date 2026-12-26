@@ -215,10 +215,10 @@ function frame(now){
   focused+=(+focusMode-focused)*k;tilt+=(lean-tilt)*k;angle+=(spin-angle)*k;
   const w=worlds[index],radius=R*(1+.17*focused)*(1-.998*jump);
   const cx=center+(W/2-center)*focused,cy=baseY+(H/2-baseY)*focused+Math.sin(time*.49)*R*.017;
-  const satelliteAngle=-.82+Math.sin(time*.13)*.27+angle*.24;
-  const mx=cx+Math.cos(satelliteAngle)*radius*1.4,my=cy+Math.sin(satelliteAngle)*radius*1.28;
+  const satelliteAngle=-.55+Math.sin(time*.13)*.14+angle*.24;
+  const mx=cx+Math.cos(satelliteAngle)*radius*1.4,my=Math.max(H*.16,cy+Math.sin(satelliteAngle)*radius*1.28);
   const label=$('.callout');label.style.left=mx+'px';label.style.top=my-radius*.108+'px';
-  label.style.opacity=mx>W-45||my<H*.22||jump>.08?'0':'1';
+  label.style.opacity=focusMode||mx>W-45||my<H*.12+90||jump>.08?'0':'1';
   if(renderer){
     group.position.set(cx-W/2,H/2-cy,0);group.scale.setScalar(radius);
     group.rotation.set(w.pitch+tilt+.024*Math.sin(time*.28),0,w.tilt+Math.sin(angle*.45)*.4+jump*1.45,'ZXY');
