@@ -1,10 +1,16 @@
-# Vespera · A planetary atlas
+<h1 align="center">Vespera · A planetary atlas</h1>
 
-[**Visit the interactive atlas ↗**](https://djordje3002.github.io/VesperaOrbit/) · Three.js · WebGL 2 · GLSL · JavaScript
+<p align="center">Tilt a ringed planet until its rings almost disappear. The shadow on the clouds gives away their shape.</p>
+
+<p align="center"><a href="https://djordje3002.github.io/VesperaOrbit/"><strong>Explore the atlas ↗</strong></a> &nbsp; · &nbsp; Three.js · WebGL 2 · GLSL</p>
 
 [![Aurelia with a luminous ring plane and the moon Elara](https://github.com/user-attachments/assets/ba33a6ca-3125-47d9-858c-2799d4ad84d3)](https://djordje3002.github.io/VesperaOrbit/)
 
-Tilt Aurelia until its rings turn edge-on. Watch the shadow move across the clouds, then pull back through the star field and travel to the next world. Vespera is a fictional planetary atlas. The planets, satellites and physical measurements are all invented for this project.
+## Compare two ring systems
+
+On **Aurelia**, drag vertically until the rings turn edge-on. Press **F** to hide the controls and follow the shadow across the surface. Return to the atlas and switch to **Niveus** to compare its steeply tilted rings.
+
+All four planets, their satellites and their measurements are fictional.
 
 ## A short tour
 
@@ -63,3 +69,5 @@ Change the palettes, tilt, pitch or ring radius in `worlds` to customize a plane
 ## Credits
 
 Created for [Djordje3002](https://github.com/Djordje3002). Built with [Three.js](https://threejs.org/) r188 and Manrope. See [third-party notices](THIRD-PARTY.txt) for the MIT and SIL Open Font licenses. Both screenshots show the running site.
+
+[Explore the atlas ↗](https://djordje3002.github.io/VesperaOrbit/) · [More interactive projects](https://github.com/Djordje3002#03--creative-development--3d)
